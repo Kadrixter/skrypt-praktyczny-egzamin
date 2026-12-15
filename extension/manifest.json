@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Skoczylas testy",
+  "version": "1.0.0",
+  "description": "Znacznik poprawnych odpowiedzi, scraper odpowiedzi i kalkulator % dla praktycznyegzamin.pl",
+  "permissions": ["storage", "unlimitedStorage"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Skoczylas testy – baza odpowiedzi" },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": ["https://www.praktycznyegzamin.pl/*", "https://praktycznyegzamin.pl/*"],
+      "js": ["common.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <title>Skoczylas testy – baza</title>
+  <style>
+    :root { color-scheme: dark; }
+    html { background: #17181a; }
+    body { font: 14px sans-serif; max-width: 520px; margin: 30px auto; padding: 0 16px; color: #d2d3d6; }
+    button { padding: 6px 12px; margin: 4px 4px 4px 0; font: 14px sans-serif; color: #eee; border: 2px solid #555; border-radius: 6px; background: #26282b; cursor: pointer; }
+    button:hover { background: #33363a; border-color: #888; }
+    .count { font-size: 22px; font-weight: bold; color: #fff; }
+    .status { margin-top: 10px; min-height: 18px; }
+    kbd { border: 1px solid #666; border-radius: 3px; padding: 0 4px; background: #26282b; }
+  </style>
+</head>
+<body>
+  <h2>Baza odpowiedzi</h2>
+  <p>Pytań w bazie: <span class="count" id="count">…</span></p>
+  <button id="import">📂 Importuj odpowiedzi.json</button>
+  <button id="export">💾 Eksportuj odpowiedzi.json</button>
+  <button id="clear">🗑 Wyczyść bazę</button>
+  <input type="file" id="file" accept=".json" hidden>
+  <div class="status" id="status"></div>
+  <h3>Skróty na praktycznyegzamin.pl</h3>
+  <p><kbd>Alt</kbd>+<kbd>G</kbd> – mini okienko · <kbd>Alt</kbd>+<kbd>Q</kbd> – znacznik wł./wył.</p>
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

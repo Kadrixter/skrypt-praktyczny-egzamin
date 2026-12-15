@@ -1,0 +1,5 @@
+/* Znacznik poprawnej odpowiedzi – widoczny tylko po najechaniu myszką */
+[data-st-ok]:hover::after {
+  content: " •";
+  opacity: 0.5;
+}
